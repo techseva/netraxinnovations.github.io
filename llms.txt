@@ -1,0 +1,35 @@
+# Netra Plus
+
+> Netra Plus is a free Android app for blind and visually impaired people, made in India by Netra X Developers. It has 47 accessible tools that read text, describe what the camera sees, identify currency notes, announce the time, battery, callers and UPI payments, and convert documents. Every screen is built and tested with TalkBack.
+
+- Website: https://netraplusvision.in/
+- Google Play: https://play.google.com/store/apps/details?id=com.netrax.plus
+- Platform: Android. Connect to Windows links the app with a Windows computer.
+- Price: free to download; most tools are free. Premium: ₹39 for 1 month, ₹99 for 3 months, ₹169 for 6 months, ₹269 for 1 year, paid once per plan (India only for now).
+- Maker: Netra X Developers, founded by Arun Kumar, a visually impaired developer from Andhra Pradesh, India.
+- Contact: netraplushelpdesk@gmail.com
+
+## Main features
+
+- Camera and reading: Object Detector (works offline), Image Analyser, Instant Reader, Document Reader, Image OCR, Cash Reader, Document Scanner, Talking Camera.
+- Voice and announcers: Time Announcer, Battery Announcer, Caller Announcer, UPI Payment Announcer (PhonePe, Google Pay and others), Voice Typer (170+ languages), Voice Record, Text To Audio, Netra Infinity TTS (switches language mid-sentence).
+- AI, news and learning: Netra AI, Information HUB, News HUB, Daily Quiz, Netra Image Generator, Image Generator, Code Runner, Computer Shortcuts.
+- Books, radio and media: Netra eBooks and Netra Audio Books (free books in Telugu, Hindi, English and more), Netra Radio, My Player.
+- Documents and files: Document Creator, PDF Converter Tools (offline), Image Tools, Resume Builder, File Protect & Unprotect, Send files (end-to-end encrypted), Connect to Windows.
+- Everyday tools: Netra Plus Navigator, Talking Calculator, QR Scanner and Generate, Translator (100+ languages), Currency Converter, WhatsApp Direct Message.
+- Notes and vault: Note Pad, Link Saver, Password Saver.
+
+## Pages
+
+- [Features](https://netraplusvision.in/#features): every tool with steps to use it
+- [Subscription Plans](https://netraplusvision.in/#plans): Premium prices and what it includes
+- [Questions and answers](https://netraplusvision.in/#faq)
+- [Privacy policy](https://netraplusvision.in/#privacy)
+- [Terms of use](https://netraplusvision.in/#terms)
+- [Refund policy](https://netraplusvision.in/#refund)
+
+## Other apps by Netra X Developers
+
+- Talking Calculator Vision+: https://play.google.com/store/apps/details?id=com.talkingcalculator
+- Computer Shortcuts+ Pro: https://play.google.com/store/apps/details?id=com.netrax.shortcuthubplus
+- Interest Calculator: https://play.google.com/store/apps/details?id=com.netrax.interestcalculator
